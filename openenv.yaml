@@ -1,0 +1,42 @@
+name: customer_support_env
+version: 1.0.0
+description: A real-world customer support ticket management environment.
+author: Vaishnavi Bhagat's team
+tags:
+  - customer-support
+  - nlp
+  - classification
+  - extraction
+  - openenv
+observation_space:
+  type: object
+  properties:
+    current_ticket:
+      type: object
+    history:
+      type: array
+    knowledge_base_snippet:
+      type: string
+action_space:
+  type: object
+  properties:
+    action_type:
+      type: string
+    category:
+      type: string
+    priority:
+      type: string
+    extracted_data:
+      type: object
+    response_text:
+      type: string
+tasks:
+  - id: task_1
+    name: Basic Triage
+    difficulty: easy
+  - id: task_2
+    name: Data Extraction
+    difficulty: medium
+  - id: task_3
+    name: Complete Resolution
+    difficulty: hard

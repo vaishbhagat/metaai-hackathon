@@ -1,0 +1,5 @@
+{
+  "name": "OpenEnv: Customer Support Agent",
+  "description": "A real-world RL environment for training customer support agents to triage, extract info, and respond to tickets.",
+  "requestFramePermissions": []
+}
